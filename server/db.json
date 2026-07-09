@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "_id": "u_student_demo",
+      "fullName": "Katherine Johnson",
+      "email": "student@antigravity.edu",
+      "passwordHash": "$2b$10$2YXctaJoyVR1B0MmZbl40.FYxzmnHipGDBMeIbcH/QOqKW63FO8Xq",
+      "role": "student",
+      "createdAt": "2026-07-08T16:28:27.916Z"
+    },
+    {
+      "_id": "u_admin_demo",
+      "fullName": "Director Charles Bolden",
+      "email": "admin@antigravity.edu",
+      "passwordHash": "$2b$10$TkJAIpvH6CysSpobW9xnoeGg7fhi0qWIRePSb0.NI/gQCFHG7Yzx2",
+      "role": "admin",
+      "createdAt": "2026-07-08T16:28:27.916Z"
+    }
+  ],
+  "applications": [
+    {
+      "_id": "a_seeded_1",
+      "userId": "seeded_std_1",
+      "fullName": "Alan Shepard",
+      "email": "ashepard@antigravity.edu",
+      "course": "B.S. Aerospace Engineering & Astrodynamics",
+      "gpa": 3.92,
+      "documents": [
+        "transcript_s1.pdf",
+        "recommendation_s1.pdf"
+      ],
+      "status": "Pending",
+      "appliedAt": "2026-07-06T16:28:27.917Z"
+    },
+    {
+      "_id": "a_seeded_2",
+      "userId": "seeded_std_2",
+      "fullName": "Sally Ride",
+      "email": "sride@antigravity.edu",
+      "course": "M.S. Gravitational Wave Physics",
+      "gpa": 4,
+      "documents": [
+        "transcript_s2.pdf",
+        "recommendation_s2.pdf",
+        "personal_statement.pdf"
+      ],
+      "status": "Approved",
+      "appliedAt": "2026-07-07T16:28:27.917Z"
+    },
+    {
+      "_id": "a_seeded_3",
+      "userId": "seeded_std_3",
+      "fullName": "Neil Armstrong",
+      "email": "narmstrong@antigravity.edu",
+      "course": "Ph.D. Advanced Materials & Metamaterials",
+      "gpa": 3.78,
+      "documents": [
+        "transcript_s3.pdf"
+      ],
+      "status": "Pending",
+      "appliedAt": "2026-07-08T16:28:27.917Z"
+    }
+  ]
+}

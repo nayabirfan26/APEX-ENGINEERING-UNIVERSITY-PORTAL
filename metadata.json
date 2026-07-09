@@ -1,0 +1,6 @@
+{
+  "name": "Apex University Admission Portal",
+  "description": "An elite, full-stack MERN University Admission Portal featuring a pristine Light Theme, dynamic course filtration by academic department, real-time GPA validation, and an interactive admin evaluation board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
